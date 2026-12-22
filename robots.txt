@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://islom217.github.io/nexora/sitemap.xml

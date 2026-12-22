@@ -6,6 +6,17 @@
     <title>NEXORA Browser — download for Windows</title>
     <meta name="description" content="NEXORA is a calm, dark desktop web browser for Windows with workspaces, reader view, tracker blocking and a built-in assistant." />
     <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0d12" />
+    <link rel="canonical" href="https://islom217.github.io/nexora/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NEXORA Browser" />
+    <meta property="og:title" content="NEXORA Browser — the web, without the noise" />
+    <meta property="og:description" content="A calm, dark desktop web browser for Windows with workspaces, reader view, tracker blocking and a built-in assistant. Free download." />
+    <meta property="og:url" content="https://islom217.github.io/nexora/" />
+    <meta property="og:image" content="https://islom217.github.io/nexora/assets/home.png" />
+    <meta property="og:image:width" content="2380" />
+    <meta property="og:image:height" content="1507" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
     <style>
       :root {
@@ -41,6 +52,8 @@
       .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 700; letter-spacing: 0.24em; font-size: 14px; }
       .brand img { width: 28px; height: 28px; }
       nav { margin-left: auto; display: flex; gap: 24px; font-size: 14px; }
+      footer a { color: var(--text-2); transition: color 150ms var(--ease); }
+      footer a:hover { color: var(--text); }
       nav a { color: var(--text-2); text-decoration: none; transition: color 150ms var(--ease); }
       nav a:hover { color: var(--text); }
 
@@ -159,6 +172,7 @@
         <nav aria-label="Sections">
           <a href="#features">Features</a>
           <a href="#privacy">Privacy</a>
+          <a href="#new">What's new</a>
           <a href="#install">Install</a>
         </nav>
       </div>
@@ -175,7 +189,7 @@
             Download NEXORA
           </a>
           <p class="meta"><span>Windows 10 and 11, 64-bit</span><span>118 MB</span><span>Free</span></p>
-          <div class="shot"><img src="assets/home.png" width="2380" height="1507" alt="NEXORA's home page: a sidebar, one tab, a search field and shortcuts to sites" /></div>
+          <div class="shot"><img src="assets/home.png" width="2380" height="1507" alt="NEXORA's home page: a sidebar, one tab, a search field and shortcuts to sites" decoding="async" /></div>
         </div>
       </div>
 
@@ -207,7 +221,7 @@
             <div class="card">
               <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5" /><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3z" /></svg></div>
               <h3>Tabs that stay put</h3>
-              <p>Pin, mute, duplicate, reorder and reopen tabs. The session is saved as you browse, so a crash or power cut does not lose your tabs.</p>
+              <p>Pin, mute, duplicate, reorder and reopen tabs, or open a second window with <kbd>Ctrl</kbd> <kbd>N</kbd>. The session is saved as you browse, so a crash or power cut does not lose your tabs.</p>
             </div>
             <div class="card">
               <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 10 5 5 5-5" /><path d="M5 21h14" /></svg></div>
@@ -226,10 +240,25 @@
           </div>
           <ul class="list">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Tracker blocking is on from the first start</strong>Known tracking and advertising requests are stopped, and the address bar shows how many were blocked on the page.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Your data stays on your computer</strong>History, bookmarks and settings are plain files in your Windows profile. There is no account to create.</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Pages cannot reach the browser</strong>Every site runs in its own sandbox, separate from the interface. Sites ask before using the camera, microphone or location.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Your data stays on your computer</strong>History, bookmarks and settings are kept in your Windows profile and nowhere else. There is no account to create, and cleared history is overwritten on disk.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Pages cannot reach the browser</strong>Every site runs in its own sandbox, separate from the interface. Sites ask before using the camera, microphone or location, and you can reset your answer from the lock in the address bar.</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Broken HTTPS is refused</strong>A site with an expired, self-signed or mismatched certificate is not opened, and there is no "continue anyway".</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Private windows</strong><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>N</kbd> opens a window that keeps no history, cookies or session after it closes.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Written by hand for each release: scripts/checksum.mjs refuses to build the page if the version here is not the current one. -->
+      <section id="new">
+        <div class="wrap split">
+          <div>
+            <h2>New in 0.2.0</h2>
+            <p class="sub">Installing over 0.1.0 keeps your bookmarks, settings and history.</p>
+          </div>
+          <ul class="list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Several windows</strong><kbd>Ctrl</kbd> <kbd>N</kbd> opens another window with its own tabs, and any link can be opened in a new window. Bookmarks, history and downloads are shared between them.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>A history that scales</strong>Up to 100,000 visits, still quick to search. Your existing history is converted the first time you start.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Site permissions are remembered</strong>Allow or block the camera, microphone, location or notifications once per site. Private windows forget the answer when they close.</span></li>
           </ul>
         </div>
       </section>
@@ -261,7 +290,7 @@
     <footer>
       <div class="wrap">
         <span>NEXORA Browser 0.2.0 · built 2026-12-22</span>
-        <span>Built on Chromium through Electron.</span>
+        <span><a href="https://github.com/islom217/nexora/releases">All versions</a> · Built on Chromium through Electron.</span>
       </div>
     </footer>
 
